@@ -1,4 +1,3 @@
-import React from 'react'
 import { Instagram, Youtube, Twitter, PenTool, BarChart2, Search } from 'lucide-react'
 
 const features = [

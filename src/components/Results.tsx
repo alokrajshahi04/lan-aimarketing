@@ -1,4 +1,3 @@
-import React from 'react'
 import { TrendingUp, Users, Award } from 'lucide-react'
 
 const results = [
